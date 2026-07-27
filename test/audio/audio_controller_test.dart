@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:audioplayers/audioplayers.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:io_flip/audio/audio_controller.dart';
@@ -52,7 +53,7 @@ ValueNotifier<bool> _createMockNotifier() {
 }
 
 void main() {
-  TestWidgetsFlutterBinding.ensureInitialized();
+  final binding = TestWidgetsFlutterBinding.ensureInitialized();
 
   group('AudioController', () {
     late SettingsController settingsController;
@@ -62,6 +63,19 @@ void main() {
 
     setUpAll(() {
       registerFallbackValue(AssetSource(''));
+
+      // Tests below construct a real (non-mocked) `AudioPlayer` via the
+      // default `AudioController()` constructor, which now initializes the
+      // audioplayers global platform channel on creation.
+      for (final channel in [
+        'xyz.luan/audioplayers.global',
+        'xyz.luan/audioplayers',
+      ]) {
+        binding.defaultBinaryMessenger.setMockMethodCallHandler(
+          MethodChannel(channel),
+          (_) async => null,
+        );
+      }
     });
 
     setUp(() {

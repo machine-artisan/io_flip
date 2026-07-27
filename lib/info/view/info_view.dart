@@ -77,7 +77,7 @@ class InfoView extends StatelessWidget {
               recognizer: TapGestureRecognizer()
                 ..onTap = () => openLink(link.value),
             ),
-          )
+          ),
         ],
       ],
     );

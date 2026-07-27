@@ -44,7 +44,7 @@ class _ConnectionOverlayFailure extends StatelessWidget {
         if (child != null) child!,
         Positioned.fill(
           child: Material(
-            color: IoFlipColors.seedScrim.withOpacity(0.75),
+            color: IoFlipColors.seedScrim.withValues(alpha: 0.75),
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [

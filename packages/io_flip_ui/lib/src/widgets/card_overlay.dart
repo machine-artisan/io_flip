@@ -87,7 +87,7 @@ class CardOverlay extends StatelessWidget {
       borderRadius: borderRadius,
       child: DecoratedBox(
         decoration: BoxDecoration(
-          color: isDimmed ? IoFlipColors.seedBlack.withOpacity(.4) : null,
+          color: isDimmed ? IoFlipColors.seedBlack.withValues(alpha: .4) : null,
           border: Border.all(width: 4, color: color),
           borderRadius: borderRadius,
         ),

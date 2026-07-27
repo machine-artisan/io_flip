@@ -722,7 +722,7 @@ class _GameBoardState extends State<_GameBoard> with TickerProviderStateMixin {
             _ClashScene(
               onFinished: clashSceneCompleted,
               boardSize: boardSize,
-            )
+            ),
           ],
         ),
       ),
@@ -760,7 +760,7 @@ class _PlaceholderCard extends StatelessWidget {
       child: Container(
         alignment: Alignment.center,
         decoration: BoxDecoration(
-          color: IoFlipColors.seedWhite.withOpacity(0.15),
+          color: IoFlipColors.seedWhite.withValues(alpha: 0.15),
           borderRadius: BorderRadius.circular(rect.width * 0.08),
           border: Border.all(
             color: IoFlipColors.seedPaletteNeutral95,
@@ -904,7 +904,7 @@ class _ClashCard extends StatelessWidget {
       child: Container(
         alignment: Alignment.center,
         decoration: BoxDecoration(
-          color: IoFlipColors.seedWhite.withOpacity(0.15),
+          color: IoFlipColors.seedWhite.withValues(alpha: 0.15),
           borderRadius: BorderRadius.circular(rect.width * 0.08),
           border: Border.all(
             color: IoFlipColors.seedPaletteNeutral95,
@@ -968,7 +968,7 @@ class _BoardCounter extends StatelessWidget {
         decoration: BoxDecoration(
           shape: BoxShape.circle,
           border: Border.all(
-            color: IoFlipColors.seedWhite.withOpacity(.25),
+            color: IoFlipColors.seedWhite.withValues(alpha: .25),
             width: 8,
             strokeAlign: BorderSide.strokeAlignOutside,
           ),

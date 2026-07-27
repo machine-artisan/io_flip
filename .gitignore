@@ -125,3 +125,6 @@ app.*.map.json
 !.idea/runConfigurations/
 
 .firebase/
+
+# Generated localization files
+/lib/l10n/gen/

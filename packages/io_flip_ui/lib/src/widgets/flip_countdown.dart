@@ -2,7 +2,7 @@ import 'dart:math';
 import 'dart:ui';
 
 import 'package:flame/cache.dart';
-import 'package:flame/extensions.dart';
+import 'package:flame/extensions.dart' hide Matrix4;
 import 'package:flame/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:io_flip_ui/gen/assets.gen.dart';
@@ -168,7 +168,12 @@ class _MobileFlipCountdownPhase extends StatelessWidget {
       alignment: Alignment.center,
       transform: Matrix4.identity()
         ..rotateZ(lerpDouble(-pi / 12, 0, t)!)
-        ..scale(lerpDouble(0.75, 1, t)),
+        ..scaleByDouble(
+          lerpDouble(0.75, 1, t)!,
+          lerpDouble(0.75, 1, t)!,
+          lerpDouble(0.75, 1, t)!,
+          1,
+        ),
       child: image,
     );
   }

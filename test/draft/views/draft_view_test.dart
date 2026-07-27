@@ -101,7 +101,7 @@ void main() {
             selectedCards: const [],
             status: DraftStateStatus.deckLoaded,
             firstCardOpacity: 1,
-          )
+          ),
         ],
       );
       await tester.pumpSubject(draftBloc: draftBloc);
@@ -117,7 +117,7 @@ void main() {
             selectedCards: const [],
             status: DraftStateStatus.deckLoaded,
             firstCardOpacity: 1,
-          )
+          ),
         ],
       );
       await tester.pumpSubject(draftBloc: draftBloc);
@@ -135,7 +135,7 @@ void main() {
             selectedCards: const [],
             status: DraftStateStatus.deckLoaded,
             firstCardOpacity: 1,
-          )
+          ),
         ],
       );
       await tester.pumpSubject(
@@ -159,7 +159,7 @@ void main() {
             selectedCards: const [],
             status: DraftStateStatus.deckLoaded,
             firstCardOpacity: 1,
-          )
+          ),
         ],
       );
       await tester.pumpSubject(draftBloc: draftBloc);
@@ -179,7 +179,7 @@ void main() {
             selectedCards: const [],
             status: DraftStateStatus.deckLoaded,
             firstCardOpacity: 1,
-          )
+          ),
         ],
       );
       await tester.pumpSubject(draftBloc: draftBloc);
@@ -200,7 +200,7 @@ void main() {
             selectedCards: const [],
             status: DraftStateStatus.deckLoaded,
             firstCardOpacity: 1,
-          )
+          ),
         ],
       );
       await tester.pumpSubject(draftBloc: draftBloc);
@@ -219,7 +219,7 @@ void main() {
             selectedCards: const [],
             status: DraftStateStatus.deckLoaded,
             firstCardOpacity: 1,
-          )
+          ),
         ],
       );
       await tester.pumpSubject(draftBloc: draftBloc);
@@ -240,7 +240,7 @@ void main() {
               selectedCards: const [],
               status: DraftStateStatus.deckLoaded,
               firstCardOpacity: 1,
-            )
+            ),
           ],
         );
         await tester.pumpSubject(draftBloc: draftBloc);
@@ -260,7 +260,7 @@ void main() {
             selectedCards: const [],
             status: DraftStateStatus.deckFailed,
             firstCardOpacity: 1,
-          )
+          ),
         ],
       );
       await tester.pumpSubject(draftBloc: draftBloc);
@@ -281,7 +281,7 @@ void main() {
               selectedCards: const [card1, card2, card3],
               status: DraftStateStatus.deckSelected,
               firstCardOpacity: 1,
-            )
+            ),
           ],
         );
         await tester.pumpSubject(draftBloc: draftBloc);
@@ -303,7 +303,7 @@ void main() {
               selectedCards: const [card1, card2, card3],
               status: DraftStateStatus.deckSelected,
               firstCardOpacity: 1,
-            )
+            ),
           ],
         );
         await tester.pumpSubject(
@@ -334,7 +334,7 @@ void main() {
               selectedCards: const [card1, card2, card3],
               status: DraftStateStatus.deckSelected,
               firstCardOpacity: 1,
-            )
+            ),
           ],
         );
         await tester.pumpSubject(
@@ -463,7 +463,7 @@ void main() {
               selectedCards: const [card1, card2, card3],
               status: DraftStateStatus.deckSelected,
               firstCardOpacity: 1,
-            )
+            ),
           ],
         );
         await tester.pumpSubject(
@@ -502,7 +502,7 @@ void main() {
               selectedCards: const [card1, card2, card3],
               status: DraftStateStatus.deckSelected,
               firstCardOpacity: 1,
-            )
+            ),
           ],
         );
         await tester.pumpSubject(
@@ -530,7 +530,7 @@ void main() {
               selectedCards: const [card1, card2, card3],
               status: DraftStateStatus.deckSelected,
               firstCardOpacity: 1,
-            )
+            ),
           ],
         );
         await tester.pumpSubject(
@@ -548,7 +548,7 @@ void main() {
         verifyNever(
           () => goRouter.goNamed(
             'match_making',
-            queryParams: {
+            queryParameters: {
               'cardId': [card1, card2, card3].map((card) => card.id).toList(),
               'inviteCode': 'invite-code',
             },
@@ -567,7 +567,7 @@ void main() {
               selectedCards: const [card1, card2, card3],
               status: DraftStateStatus.deckSelected,
               firstCardOpacity: 1,
-            )
+            ),
           ],
         );
         await tester.pumpSubject(
@@ -591,7 +591,7 @@ void main() {
               selectedCards: const [],
               status: DraftStateStatus.deckLoaded,
               firstCardOpacity: 1,
-            )
+            ),
           ],
         );
         final audioController = _MockAudioController();
@@ -614,7 +614,7 @@ void main() {
               selectedCards: const [],
               status: DraftStateStatus.deckLoaded,
               firstCardOpacity: 1,
-            )
+            ),
           ],
         );
         final audioController = _MockAudioController();

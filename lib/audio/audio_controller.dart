@@ -174,6 +174,7 @@ class AudioController {
         }
         break;
       case AppLifecycleState.inactive:
+      case AppLifecycleState.hidden:
         // No need to react to this state change.
         break;
     }
@@ -243,6 +244,12 @@ class AudioController {
           'or looping forever.',
         );
         await _playFirstSongInPlaylist();
+        break;
+      case PlayerState.disposed:
+        _log.warning(
+          'resumeMusic() called when the music player is disposed. '
+          'Nothing to do.',
+        );
         break;
     }
   }

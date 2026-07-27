@@ -85,8 +85,8 @@ void main() {
             Matrix4.zero()
               ..setIdentity()
               ..setEntry(3, 2, 0.001)
-              ..scale(0.5)
-              ..translate(20.0, 30, 40)
+              ..scaleByDouble(0.5, 0.5, 0.5, 1)
+              ..translateByDouble(20, 30, 40, 1)
               ..rotateX(0.1)
               ..rotateY(0.5)
               ..rotateZ(0.2),
@@ -101,8 +101,8 @@ void main() {
             Matrix4.zero()
               ..setIdentity()
               ..setEntry(3, 2, 0.001)
-              ..scale(2.0)
-              ..translate(100.0, 110, 120)
+              ..scaleByDouble(2, 2, 2, 1)
+              ..translateByDouble(100, 110, 120, 1)
               ..rotateX(0.3)
               ..rotateY(0.75)
               ..rotateZ(0.5),
@@ -117,8 +117,8 @@ void main() {
             Matrix4.zero()
               ..setIdentity()
               ..setEntry(3, 2, 0.001)
-              ..scale(1.25)
-              ..translate(60.0, 70, 80)
+              ..scaleByDouble(1.25, 1.25, 1.25, 1)
+              ..translateByDouble(60, 70, 80, 1)
               ..rotateX(0.2)
               ..rotateY(0.625)
               ..rotateZ(0.35),

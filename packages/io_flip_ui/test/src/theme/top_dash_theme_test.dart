@@ -11,7 +11,7 @@ void main() {
 
       test('background color is IoFlipColors.seedBlack', () {
         expect(
-          IoFlipTheme.themeData.colorScheme.background,
+          IoFlipTheme.themeData.colorScheme.surface,
           IoFlipColors.seedBlack,
         );
       });

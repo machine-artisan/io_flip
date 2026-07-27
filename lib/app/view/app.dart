@@ -119,7 +119,7 @@ class _AppState extends State<App> {
           ),
           BlocProvider(
             create: (_) => widget.termsOfUseCubit ?? TermsOfUseCubit(),
-          )
+          ),
         ],
         child: Builder(
           builder: (context) {

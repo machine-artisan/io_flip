@@ -25,7 +25,7 @@ class IoFlipTheme {
   static ColorScheme get _colorScheme {
     return ColorScheme.fromSeed(
       seedColor: IoFlipColors.seedBlue,
-      background: IoFlipColors.seedBlack,
+      surface: IoFlipColors.seedBlack,
     );
   }
 
@@ -38,11 +38,11 @@ class IoFlipTheme {
         : IoFlipTextStyles.desktop.textTheme;
   }
 
-  static TabBarTheme get _tabBarTheme {
+  static TabBarThemeData get _tabBarTheme {
     const yellow = IoFlipColors.seedYellow;
     const grey = IoFlipColors.seedGrey50;
 
-    return const TabBarTheme(
+    return const TabBarThemeData(
       labelColor: yellow,
       indicatorColor: yellow,
       unselectedLabelColor: grey,
@@ -53,10 +53,10 @@ class IoFlipTheme {
     );
   }
 
-  static DialogTheme get _dialogTheme {
+  static DialogThemeData get _dialogTheme {
     const black = IoFlipColors.seedBlack;
 
-    return const DialogTheme(
+    return const DialogThemeData(
       backgroundColor: black,
       surfaceTintColor: Colors.transparent,
     );

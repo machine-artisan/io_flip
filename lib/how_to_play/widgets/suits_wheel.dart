@@ -63,7 +63,7 @@ class SuitsWheel extends StatelessWidget {
                 },
               ),
               _AffectedArrows(affectedIndexes),
-              _AffectedIndicators(affectedIndexes)
+              _AffectedIndicators(affectedIndexes),
             ],
           ),
         ),
@@ -105,7 +105,7 @@ class SuitItem extends StatelessWidget {
           end: isAffected || isReference ? 0 : 1,
         ),
         builder: (_, number, __) {
-          final color = IoFlipColors.seedGrey30.withOpacity(number);
+          final color = IoFlipColors.seedGrey30.withValues(alpha: number);
           return ColorFiltered(
             colorFilter: ColorFilter.mode(color, BlendMode.srcATop),
             child: child,
@@ -208,7 +208,9 @@ class _AffectedIndicator extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final backgroundColor = Theme.of(context).dialogBackgroundColor;
+    final theme = Theme.of(context);
+    final backgroundColor =
+        theme.dialogTheme.backgroundColor ?? theme.colorScheme.surface;
     return DecoratedBox(
       decoration: BoxDecoration(
         shape: BoxShape.circle,

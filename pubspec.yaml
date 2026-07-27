@@ -10,11 +10,11 @@ environment:
 dependencies:
   api_client:
     path: packages/api_client
-  audioplayers: ^3.0.1
+  audioplayers: ^6.8.1
   authentication_repository:
     path: packages/authentication_repository
   bloc: ^8.1.1
-  cloud_firestore: ^4.5.0
+  cloud_firestore: ^6.7.1
   code_text_field: ^1.1.0
   collection: ^1.17.0
   config_repository:
@@ -22,58 +22,58 @@ dependencies:
   connection_repository:
     path: packages/connection_repository
   cross_file: ^0.3.3+4
-  device_info_plus: ^8.2.2
+  device_info_plus: ^13.2.0
   equatable: ^2.0.5
-  firebase_app_check: ^0.1.2
-  firebase_auth: ^4.4.0
-  firebase_core: ^2.5.0
-  firebase_crashlytics: ^3.1.0
-  firebase_storage: ^11.1.0
-  flame:
-    git:
-      url: https://github.com/willhlas/flame
-      path: packages/flame
-      ref: main
+  firebase_app_check: ^0.4.5+2
+  firebase_auth: ^6.5.6
+  firebase_core: ^4.12.1
+  firebase_crashlytics: ^5.2.6
+  firebase_storage: ^13.4.5
+  flame: ^1.38.0
   flutter:
     sdk: flutter
   flutter_bloc: ^8.1.2
   flutter_highlight: ^0.7.0
   flutter_localizations:
     sdk: flutter
-  flutter_svg: ^2.0.5
+  flutter_svg: ^2.3.0
   game_domain:
     path: api/packages/game_domain
   game_script_machine:
     path: api/packages/game_script_machine
-  go_router: ^6.5.8
+  go_router: ^17.3.0
   highlight: ^0.7.0
-  intl: ^0.18.0
+  intl: ^0.20.2
   io_flip_ui:
     path: packages/io_flip_ui
   logging: ^1.1.1
   match_maker_repository:
     path: packages/match_maker_repository
   provider: ^6.0.5
-  share_plus: ^6.3.1
-  shared_preferences: ^2.1.0
-  styled_text: ^7.0.0
+  share_plus: ^13.3.0
+  shared_preferences: ^2.5.5
+  styled_text: ^9.0.0
   url_launcher: ^6.1.10
 
 dev_dependencies:
   bloc_test: ^9.1.1
-  build_runner: ^2.3.3
+  build_runner: ^2.15.1
   fake_async: ^1.3.1
-  flutter_gen_runner: ^5.3.0
+  flutter_gen_runner: ^5.15.0
   flutter_test:
     sdk: flutter
-  mocktail: ^0.3.0
-  mocktail_image_network: ^0.3.1
+  mocktail: ^1.0.5
+  mocktail_image_network: ^1.3.0
   plugin_platform_interface: ^2.1.4
   url_launcher_platform_interface: ^2.1.2
-  very_good_analysis: ^4.0.0
+  very_good_analysis: ^10.3.0
 
+# hetu_script (a transitive dependency via game_script_machine) is
+# unmaintained and pins intl to ^0.17.0, which conflicts with the intl
+# version flutter_localizations pins from the Flutter SDK. Force the
+# SDK-required version; hetu_script doesn't touch intl at runtime.
 dependency_overrides:
-  intl: ^0.17.0
+  intl: ^0.20.2
 
 flutter:
   uses-material-design: true

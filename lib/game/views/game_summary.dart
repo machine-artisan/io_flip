@@ -177,7 +177,7 @@ class _ResultViewState extends State<_ResultView> {
             horizontal: horizontalMargin,
             vertical: IoFlipSpacing.md,
           ),
-          backgroundColor: IoFlipColors.seedBlack.withOpacity(.7),
+          backgroundColor: IoFlipColors.seedBlack.withValues(alpha: .7),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(24),
           ),
@@ -327,7 +327,7 @@ class _RoundSummary extends StatelessWidget {
             style: IoFlipTextStyles.bodyLG.copyWith(
               color: IoFlipColors.seedWhite,
             ),
-          )
+          ),
         ],
       ),
     );

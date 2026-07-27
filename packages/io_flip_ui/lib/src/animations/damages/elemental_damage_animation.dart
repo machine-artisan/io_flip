@@ -155,7 +155,7 @@ class _ElementalDamageAnimationState extends State<ElementalDamageAnimation> {
                       onComplete: _onStepCompleted,
                     ),
                   ),
-                )
+                ),
             ],
           );
         case DamageAnimationState.sending:
@@ -179,7 +179,7 @@ class _ElementalDamageAnimationState extends State<ElementalDamageAnimation> {
                       widget.assetSize,
                     ),
                   ),
-                )
+                ),
             ],
           );
         case DamageAnimationState.receiving:
@@ -208,7 +208,7 @@ class _ElementalDamageAnimationState extends State<ElementalDamageAnimation> {
                     _onStepCompleted,
                     widget.assetSize,
                   ),
-                )
+                ),
             ],
           );
         case DamageAnimationState.waitingVictory:
@@ -253,7 +253,7 @@ class _ElementalDamageAnimationState extends State<ElementalDamageAnimation> {
                       onComplete: _onStepCompleted,
                     ),
                   ),
-                )
+                ),
             ],
           );
         case DamageAnimationState.ended:
@@ -299,7 +299,7 @@ class _ElementalDamageAnimationState extends State<ElementalDamageAnimation> {
                     assetSize: widget.assetSize,
                     onComplete: _onStepCompleted,
                   ),
-                )
+                ),
             ],
           );
         case DamageAnimationState.sending:
@@ -323,7 +323,7 @@ class _ElementalDamageAnimationState extends State<ElementalDamageAnimation> {
                       widget.assetSize,
                     ),
                   ),
-                )
+                ),
             ],
           );
         case DamageAnimationState.receiving:
@@ -350,7 +350,7 @@ class _ElementalDamageAnimationState extends State<ElementalDamageAnimation> {
                     _onStepCompleted,
                     widget.assetSize,
                   ),
-                )
+                ),
             ],
           );
         case DamageAnimationState.waitingVictory:
@@ -393,7 +393,7 @@ class _ElementalDamageAnimationState extends State<ElementalDamageAnimation> {
                     assetSize: widget.assetSize,
                     onComplete: _onStepCompleted,
                   ),
-                )
+                ),
             ],
           );
         case DamageAnimationState.ended:

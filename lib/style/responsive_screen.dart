@@ -111,7 +111,7 @@ class ResponsiveScreen extends StatelessWidget {
                           ),
                         ),
                       ),
-                    )
+                    ),
                   ],
                 ),
               ),

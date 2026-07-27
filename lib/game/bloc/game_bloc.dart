@@ -181,7 +181,7 @@ class GameBloc extends Bloc<GameEvent, GameState> {
       String? lastPlayedCard;
       for (final cardId in [
         ...matchStatePlayerMoves,
-        ...matchStateOpponentMoves
+        ...matchStateOpponentMoves,
       ]) {
         if (!playedCardsInOrder.contains(cardId)) {
           playedCardsInOrder.add(cardId);

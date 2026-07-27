@@ -518,7 +518,7 @@ void main() {
             guest: 'guest1',
             hostConnected: true,
             guestConnected: true,
-          )
+          ),
         ]),
       );
 
@@ -552,7 +552,7 @@ void main() {
           DraftMatch(
             id: '123',
             host: 'host1',
-          )
+          ),
         ]),
       );
 
@@ -591,7 +591,7 @@ void main() {
             guestPlayedCards: const ['321'],
             hostPlayedCards: const ['322'],
             result: MatchResult.host,
-          )
+          ),
         ]),
       );
 
@@ -653,7 +653,7 @@ void main() {
             wins: 1,
             currentStreak: 1,
             longestStreak: 1,
-          )
+          ),
         ]),
       );
 

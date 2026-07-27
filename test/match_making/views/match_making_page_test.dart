@@ -56,7 +56,7 @@ void main() {
     setUp(() {
       goRouterState = _MockGoRouterState();
       when(() => goRouterState.extra).thenReturn(pageData);
-      when(() => goRouterState.queryParams).thenReturn({});
+      when(() => goRouterState.uri.queryParameters).thenReturn({});
     });
 
     test('routeBuilder returns a MatchMakingPage', () {

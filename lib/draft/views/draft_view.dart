@@ -53,7 +53,8 @@ class _DraftViewState extends State<DraftView> {
       if (bloc.state.status == DraftStateStatus.deckLoaded ||
           bloc.state.status == DraftStateStatus.deckSelected) {
         final providers = {
-          for (final card in bloc.state.cards) card.id: NetworkImage(card.image)
+          for (final card in bloc.state.cards)
+            card.id: NetworkImage(card.image),
         };
         _toEvict.addAll(providers);
         Future.wait([
@@ -326,7 +327,7 @@ class _TopCard extends StatelessWidget {
                   child: ShareCardDialog(card: card),
                 ),
               ),
-            )
+            ),
           ],
         ),
       ),
@@ -402,7 +403,7 @@ class _SelectedDeck extends StatelessWidget {
               key: ValueKey('SelectedCard$i'),
             ),
           ),
-        ]
+        ],
       ],
     );
   }
@@ -608,7 +609,7 @@ class _JoinPrivateMatchDialogState extends State<_JoinPrivateMatchDialog> {
             ),
             ElevatedButton(
               onPressed: () {
-                Navigator.of(context).pop(null);
+                Navigator.of(context).pop();
               },
               child: const Text('Cancel'),
             ),

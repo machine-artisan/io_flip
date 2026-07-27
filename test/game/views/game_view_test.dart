@@ -342,7 +342,7 @@ void main() {
                 MatchRound(
                   playerCardId: 'player_card',
                   opponentCardId: null,
-                )
+                ),
               ],
             ),
           );
@@ -434,7 +434,7 @@ void main() {
                 MatchRound(
                   playerCardId: 'player_card',
                   opponentCardId: 'opponent_card',
-                )
+                ),
               ],
             ),
           );
@@ -620,7 +620,7 @@ void main() {
                   playerCardId: 'player_card',
                   opponentCardId: 'opponent_card',
                   showCardsOverlay: true,
-                )
+                ),
               ],
             ),
           );
@@ -669,7 +669,7 @@ void main() {
                   playerCardId: 'player_card',
                   opponentCardId: 'opponent_card',
                   showCardsOverlay: true,
-                )
+                ),
               ],
             ),
           );
@@ -740,9 +740,9 @@ void main() {
                 MatchRound(
                   playerCardId: playerCards.first.id,
                   opponentCardId: null,
-                )
+                ),
               ],
-            )
+            ),
           ]),
           initialState: baseState,
         );
@@ -773,9 +773,9 @@ void main() {
                 MatchRound(
                   playerCardId: null,
                   opponentCardId: opponentCards.first.id,
-                )
+                ),
               ],
-            )
+            ),
           ]),
           initialState: baseState,
         );
@@ -803,7 +803,7 @@ void main() {
             MatchRound(
               playerCardId: playerCards.first.id,
               opponentCardId: opponentCards.first.id,
-            )
+            ),
           ],
         );
         whenListen(
@@ -864,7 +864,7 @@ void main() {
                 MatchRound(
                   playerCardId: playerCards.first.id,
                   opponentCardId: null,
-                )
+                ),
               ],
             ),
           );
@@ -882,7 +882,7 @@ void main() {
                 MatchRound(
                   playerCardId: playerCards.first.id,
                   opponentCardId: opponentCards.first.id,
-                )
+                ),
               ],
             ),
           );
@@ -961,7 +961,7 @@ void main() {
                 MatchRound(
                   playerCardId: playerCards.first.id,
                   opponentCardId: null,
-                )
+                ),
               ],
             ),
           );
@@ -979,7 +979,7 @@ void main() {
                 MatchRound(
                   playerCardId: playerCards.first.id,
                   opponentCardId: opponentCards.first.id,
-                )
+                ),
               ],
             ),
           );

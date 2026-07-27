@@ -7,6 +7,7 @@ import 'package:api_client/api_client.dart';
 import 'package:authentication_repository/authentication_repository.dart';
 import 'package:config_repository/config_repository.dart';
 import 'package:connection_repository/connection_repository.dart';
+import 'package:firebase_app_check/firebase_app_check.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/foundation.dart';
 import 'package:game_domain/game_domain.dart';
@@ -29,7 +30,9 @@ void main() async {
     bootstrap(
       (firestore, firebaseAuth, appCheck) async {
         await appCheck.activate(
-          webRecaptchaSiteKey: const String.fromEnvironment('RECAPTCHA_KEY'),
+          providerWeb: ReCaptchaV3Provider(
+            const String.fromEnvironment('RECAPTCHA_KEY'),
+          ),
         );
         await appCheck.setTokenAutoRefreshEnabled(true);
 

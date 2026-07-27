@@ -49,7 +49,7 @@ class PromptFormIntroView extends StatelessWidget {
                           ),
                           PromptFormIntroView._gap,
                         ],
-                      )
+                      ),
                     ],
                   ),
                 ],

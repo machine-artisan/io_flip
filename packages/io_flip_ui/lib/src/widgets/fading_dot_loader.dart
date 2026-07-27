@@ -36,7 +36,7 @@ class _FadingDotLoaderState extends State<FadingDotLoader>
         for (var i = 0; i < widget.numberOfDots; i++) ...[
           _AnimatedDot(index: i, animation: animationController),
           if (i < widget.numberOfDots - 1)
-            const SizedBox(width: IoFlipSpacing.xs)
+            const SizedBox(width: IoFlipSpacing.xs),
         ],
       ],
     );

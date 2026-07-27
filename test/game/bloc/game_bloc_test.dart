@@ -2135,7 +2135,7 @@ void main() {
             MatchRound(
               playerCardId: hostCards.first.id,
               opponentCardId: guestCards.first.id,
-            )
+            ),
           ],
         ),
         act: (bloc) => bloc.add(ClashSceneStarted()),
@@ -2146,7 +2146,7 @@ void main() {
                 playerCardId: hostCards.first.id,
                 opponentCardId: guestCards.first.id,
                 showCardsOverlay: true,
-              )
+              ),
             ],
             isClashScene: true,
           ),

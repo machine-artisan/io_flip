@@ -146,8 +146,8 @@ class CardTransform extends Matrix4 {
       CardTransform._zero()
         ..setIdentity()
         ..setEntry(3, 2, 0.001)
-        ..scale(scale)
-        ..translate(translateX, translateY, translateZ)
+        ..scaleByDouble(scale, scale, scale, 1)
+        ..translateByDouble(translateX, translateY, translateZ, 1)
         ..rotateX(rotateX)
         ..rotateY(rotateY)
         ..rotateZ(rotateZ);

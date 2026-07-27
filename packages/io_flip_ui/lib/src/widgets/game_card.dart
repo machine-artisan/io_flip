@@ -468,7 +468,7 @@ class GameCard extends StatelessWidget {
               borderRadius: borderRadius,
               isDimmed: isDimmed,
             ),
-          )
+          ),
       ],
     );
   }

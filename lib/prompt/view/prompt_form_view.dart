@@ -90,8 +90,8 @@ class _PromptFormViewState extends State<PromptFormView> {
                       end: Alignment.bottomCenter,
                       colors: [
                         backgroundColor,
-                        backgroundColor.withOpacity(0),
-                        backgroundColor.withOpacity(0),
+                        backgroundColor.withValues(alpha: 0),
+                        backgroundColor.withValues(alpha: 0),
                         backgroundColor,
                       ],
                       stops: const [0, .05, .95, 1],

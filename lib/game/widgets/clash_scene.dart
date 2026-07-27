@@ -98,7 +98,7 @@ class ClashSceneState extends State<ClashScene> with TickerProviderStateMixin {
   Future<void> onElementalComplete() async {
     if (winningCard != ComparisonResult.none) {
       setState(() {
-        bgColor = Colors.black.withOpacity(0.5);
+        bgColor = Colors.black.withValues(alpha: 0.5);
       });
 
       if (winningCard == ComparisonResult.player) {
@@ -311,10 +311,10 @@ class ClashSceneState extends State<ClashScene> with TickerProviderStateMixin {
             children: [
               if (winningCard == ComparisonResult.player) ...[
                 opponentCard,
-                playerCard
+                playerCard,
               ] else ...[
                 playerCard,
-                opponentCard
+                opponentCard,
               ],
               Positioned.fill(
                 child: Visibility(
@@ -343,7 +343,7 @@ class ClashSceneState extends State<ClashScene> with TickerProviderStateMixin {
                   onDamageReceived: onDamageRecieved,
                   pointDeductionCompleter: damageCompleter,
                   onComplete: onElementalComplete,
-                )
+                ),
             ],
           ),
         ),

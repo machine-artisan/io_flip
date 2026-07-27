@@ -108,7 +108,7 @@ class _InitialsFormViewState extends State<InitialsFormView> {
               onPressed: () {
                 context.read<InitialsFormBloc>().add(const InitialsSubmitted());
               },
-            )
+            ),
           ],
         );
       },

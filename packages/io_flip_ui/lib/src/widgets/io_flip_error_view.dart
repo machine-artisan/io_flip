@@ -42,7 +42,7 @@ class IoFlipErrorView extends StatelessWidget {
             foregroundColor: IoFlipColors.seedWhite,
             borderColor: IoFlipColors.seedPaletteNeutral40,
             onPressed: onPressed,
-          )
+          ),
         ],
       ),
     );

@@ -48,7 +48,7 @@ class LeaderboardView extends StatelessWidget {
                     ),
                   )
                   .toList(),
-            )
+            ),
           ],
         ),
       ),

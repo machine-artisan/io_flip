@@ -1,3 +1,7 @@
+import 'dart:async';
+import 'dart:typed_data';
+import 'dart:ui' as ui;
+
 import 'package:api_client/api_client.dart';
 import 'package:authentication_repository/authentication_repository.dart';
 import 'package:bloc_test/bloc_test.dart';
@@ -61,6 +65,26 @@ UISoundAdapter _createUISoundAdapter() {
   final adapter = _MockUISoundAdapter();
   when(() => adapter.playButtonSound).thenReturn(() {});
   return adapter;
+}
+
+/// A [Images] mock whose `load` resolves to a real (blank) decoded image,
+/// so widgets that build a Flame sprite animation widget (e.g. `ChargeBack`)
+/// don't leave a dangling rejected future when no test-specific [Images] is
+/// given.
+Images _createMockImages() {
+  final images = _MockImages();
+  when(() => images.load(any())).thenAnswer((_) async {
+    final completer = Completer<ui.Image>();
+    ui.decodeImageFromPixels(
+      Uint8List(4),
+      1,
+      1,
+      ui.PixelFormat.rgba8888,
+      completer.complete,
+    );
+    return completer.future;
+  });
+  return images;
 }
 
 extension PumpApp on WidgetTester {
@@ -129,8 +153,8 @@ extension PumpApp on WidgetTester {
             value: user ?? _MockUser(),
           ),
           Provider.value(
-            value: images ?? _MockImages(),
-          )
+            value: images ?? _createMockImages(),
+          ),
         ],
         child: MockGoRouterProvider(
           goRouter: router ?? _MockGoRouter(),
@@ -213,8 +237,8 @@ extension PumpAppWithRouter on WidgetTester {
             value: user ?? _MockUser(),
           ),
           Provider.value(
-            value: images ?? _MockImages(),
-          )
+            value: images ?? _createMockImages(),
+          ),
         ],
         child: MultiBlocProvider(
           providers: [

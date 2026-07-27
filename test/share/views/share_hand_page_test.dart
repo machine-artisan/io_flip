@@ -53,7 +53,7 @@ void main() {
   setUp(() {
     goRouterState = _MockGoRouterState();
     when(() => goRouterState.extra).thenReturn(pageData);
-    when(() => goRouterState.queryParams).thenReturn({});
+    when(() => goRouterState.uri.queryParameters).thenReturn({});
 
     urlLauncher = _MockUrlLauncher();
     when(

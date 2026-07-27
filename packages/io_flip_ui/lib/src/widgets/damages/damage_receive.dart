@@ -183,7 +183,10 @@ class _AnimatedRing extends StatelessWidget {
             child: Container(
               decoration: BoxDecoration(
                 gradient: RadialGradient(
-                  colors: [Colors.transparent, color.withOpacity(1 - scale)],
+                  colors: [
+                    Colors.transparent,
+                    color.withValues(alpha: 1 - scale),
+                  ],
                 ),
                 borderRadius: BorderRadius.circular(size / 2),
               ),

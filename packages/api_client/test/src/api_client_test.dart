@@ -226,7 +226,7 @@ void main() {
             Uri.parse('$baseUrl/path/to/endpoint'),
             headers: {
               'Authorization': 'Bearer $mockIdToken',
-              'X-Firebase-AppCheck': mockAppCheckToken
+              'X-Firebase-AppCheck': mockAppCheckToken,
             },
           ),
         ).called(1);
@@ -312,7 +312,7 @@ void main() {
             Uri.parse('$baseUrl/path/to/endpoint'),
             headers: {
               'Authorization': 'Bearer $mockIdToken',
-              'X-Firebase-AppCheck': mockAppCheckToken
+              'X-Firebase-AppCheck': mockAppCheckToken,
             },
           ),
         ).called(1);

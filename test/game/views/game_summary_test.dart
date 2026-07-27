@@ -167,7 +167,7 @@ void main() {
             guestPlayedCards: const [
               'opponent_card_2',
               'opponent_card_3',
-              'opponent_card'
+              'opponent_card',
             ],
             hostPlayedCards: const [
               'player_card_2',
@@ -371,7 +371,7 @@ void main() {
                 guestPlayedCards: const [
                   'opponent_card_2',
                   'opponent_card_3',
-                  'opponent_card'
+                  'opponent_card',
                 ],
                 hostPlayedCards: const [
                   'player_card_2',

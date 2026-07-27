@@ -1,8 +1,8 @@
 import 'dart:math' as math;
 
 import 'package:flame/cache.dart';
-import 'package:flame/components.dart';
-import 'package:flame/extensions.dart';
+import 'package:flame/components.dart' hide Matrix4;
+import 'package:flame/extensions.dart' hide Matrix4;
 import 'package:flame/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -259,7 +259,7 @@ class SpriteAnimationDeckPackState extends State<SpriteAnimationDeckPack> {
       images: images,
     ).then((animation) {
       if (!mounted) return;
-      final ticker = animation.ticker()
+      final ticker = animation.createTicker()
         ..onFrame = onFrame
         ..completed.then((_) => widget.onComplete());
       setState(() {
