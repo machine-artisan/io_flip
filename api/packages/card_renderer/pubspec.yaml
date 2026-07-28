@@ -10,7 +10,16 @@ dependencies:
   game_domain:
     path: ../game_domain
   http: ^0.13.5
-  image: ^4.0.15
+  # Some image release between 4.3.0 and 4.7.2 changed hslToRgb's
+  # signature from a 3-arg function returning List<int> to a 4-arg
+  # void function taking an out parameter (see rainbow_filter.dart),
+  # without a matching CHANGELOG entry or major bump. The wider api/
+  # workspace's solver already lands on 4.3.0 (db_client -> grpc
+  # ^3.1.0 -> archive ^3.0.0, which conflicts with newer image
+  # releases' archive ^4.0.9 requirement), so pin the exact version
+  # here too to keep this package's own standalone `dart pub get`
+  # consistent with how it actually resolves inside api/.
+  image: 4.3.0
 
 dev_dependencies:
   mocktail: ^0.3.0
