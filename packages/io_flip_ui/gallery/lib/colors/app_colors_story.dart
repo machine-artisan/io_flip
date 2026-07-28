@@ -467,10 +467,11 @@ class _ColorSquare extends StatelessWidget {
   }
 
   String get hexCode {
-    if (color.value.toRadixString(16).length <= 2) {
+    if (color.toARGB32().toRadixString(16).length <= 2) {
       return '--';
     } else {
-      return '#${color.value.toRadixString(16).substring(2).toUpperCase()}';
+      final hex = color.toARGB32().toRadixString(16).substring(2);
+      return '#${hex.toUpperCase()}';
     }
   }
 
