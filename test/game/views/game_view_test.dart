@@ -204,11 +204,24 @@ void main() {
           Stream.fromIterable([MatchLoadingState(), baseState]),
           initialState: MatchLoadingState(),
         );
-        await tester.pumpSubject(bloc);
+        // mocktail_image_network 1.x scopes its HttpClient override to the
+        // zone created for its own `mockNetworkImages` call (0.3.x kept it
+        // active for the whole test). `pumpSubject` already wraps `pumpApp`
+        // in one such call, but that call's own zone is torn down as soon
+        // as `pumpApp` returns - before the extra `pump()` below lets
+        // `preloadOpponentImages`' precacheImage calls actually resolve.
+        // Wrapping this whole assertion in a second `mockNetworkImages` zone
+        // keeps the mock HttpClient override alive long enough, matching
+        // the pattern mocktail_image_network's own docs use for assertions
+        // that depend on the fetched image data (not just widget presence).
+        await mockNetworkImages(() async {
+          await tester.pumpSubject(bloc);
+          await tester.pump();
 
-        for (final card in opponentCards) {
-          expect(imageCache.containsKey(NetworkImage(card.image)), isTrue);
-        }
+          for (final card in opponentCards) {
+            expect(imageCache.containsKey(NetworkImage(card.image)), isTrue);
+          }
+        });
       });
 
       testWidgets('renders the game in its initial state', (tester) async {

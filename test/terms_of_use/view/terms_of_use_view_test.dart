@@ -78,9 +78,12 @@ void main() {
         final textFinder = find.byWidgetPredicate(
           (widget) =>
               widget is RichText &&
-              tapTextSpan(widget, l10n.termsOfUseDescriptionInfixOne),
+              containsTextSpan(widget, l10n.termsOfUseDescriptionInfixOne),
         );
-        await tester.tap(textFinder);
+        tapTextSpan(
+          tester.widget<RichText>(textFinder),
+          l10n.termsOfUseDescriptionInfixOne,
+        );
         await tester.pumpAndSettle();
 
         verify(
@@ -109,9 +112,12 @@ void main() {
         final textFinder = find.byWidgetPredicate(
           (widget) =>
               widget is RichText &&
-              tapTextSpan(widget, l10n.termsOfUseDescriptionSuffix),
+              containsTextSpan(widget, l10n.termsOfUseDescriptionSuffix),
         );
-        await tester.tap(textFinder);
+        tapTextSpan(
+          tester.widget<RichText>(textFinder),
+          l10n.termsOfUseDescriptionSuffix,
+        );
         await tester.pumpAndSettle();
 
         verify(
