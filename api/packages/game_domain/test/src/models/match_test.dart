@@ -91,7 +91,7 @@ void main() {
             'shareImage': null,
           },
           'hostConnected': false,
-          'guestConnected': false
+          'guestConnected': false,
         }),
       );
     });
@@ -129,7 +129,7 @@ void main() {
                 'suit': 'fire',
               },
             ],
-          }
+          },
         }),
         equals(
           Match(

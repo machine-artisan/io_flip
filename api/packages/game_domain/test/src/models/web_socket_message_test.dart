@@ -213,7 +213,7 @@ void main() {
           expect(
             WebSocketMessage.fromJson({
               ...json,
-              'payload': const {'a': 'b'}
+              'payload': const {'a': 'b'},
             }),
             equals(message),
           );
@@ -261,7 +261,7 @@ void main() {
           expect(
             WebSocketMessage.fromJson({
               ...json,
-              'payload': const {'a': 'b'}
+              'payload': const {'a': 'b'},
             }),
             equals(message),
           );

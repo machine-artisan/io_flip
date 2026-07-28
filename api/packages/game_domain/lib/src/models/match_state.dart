@@ -37,7 +37,7 @@ enum MatchResult {
 /// {@endtemplate}
 @JsonSerializable(ignoreUnannotated: true, explicitToJson: true)
 class MatchState extends Equatable {
-  /// {@template match_state}
+  /// {@macro match_state}
   const MatchState({
     required this.id,
     required this.matchId,
@@ -46,7 +46,7 @@ class MatchState extends Equatable {
     this.result,
   });
 
-  /// {@template match_state}
+  /// Converts a `Map<String, dynamic>` into a [MatchState].
   factory MatchState.fromJson(Map<String, dynamic> json) =>
       _$MatchStateFromJson(json);
 
