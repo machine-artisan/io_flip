@@ -59,7 +59,7 @@ class FlopBloc extends Bloc<FlopEvent, FlopState> {
 
     final appCheck = FirebaseAppCheck.instance;
     await appCheck.activate(
-      webRecaptchaSiteKey: recaptchaKey,
+      providerWeb: ReCaptchaV3Provider(recaptchaKey),
     );
     await appCheck.setTokenAutoRefreshEnabled(true);
     emit(state.withNewMessage('✅ AppCheck activated'));
