@@ -16,5 +16,6 @@ jobs:
     uses: VeryGoodOpenSource/very_good_workflows/.github/workflows/flutter_package.yml@v1.12.0
     with:
       flutter_channel: stable
+      flutter_version: 3.44.6
       working_directory: flop
       min_coverage: 0

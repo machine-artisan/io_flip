@@ -11,6 +11,7 @@ jobs:
       - uses: subosito/flutter-action@e938fdf56512cc96ef2f93601a5a40bde3801046
         with:
           channel: "stable"
+          flutter-version: "3.44.6"
       - run: flutter packages get
       - run: flutter build web -t lib/main_production.dart --dart-define SHARING_ENABLED=true --dart-define ENCRYPTION_KEY=${{ secrets.ENCRYPTION_KEY_PROD }} --dart-define ENCRYPTION_IV=${{ secrets.ENCRYPTION_IV_PROD }} --dart-define RECAPTCHA_KEY=${{ secrets.RECAPTCHA_KEY_PROD }} --dart-define ALLOW_PRIVATE_MATCHES=false
       - uses: FirebaseExtended/action-hosting-deploy@v0
